@@ -1,0 +1,341 @@
+New players (128):
+Sineth Jayawardena (BAT, Sri Lanka)
+Ben Stokes (AR, England)
+Duan Jansen (AR, South Africa)
+Shamar Springer (AR, West Indies)
+Uday Saharan (BAT, India)
+M Hemanth Reddy (AR, India)
+Sukhdeep Singh Bajwa (AR, India)
+Vikalp Tiwari (AR, India)
+Mohammed Azharuddeen (WK, India)
+SDNV Prasad (WK, India)
+Tejasvi Dahiya (WK, India)
+Pratyush Kumar (BWL, India)
+Badal Rawat (BWL, India)
+Gurdeep Singh Sodhi (BWL, India)
+James Coles (AR, England)
+Keemo Paul (AR, West Indies)
+Mahli Beardman (BWL, Australia)
+Sonny Baker (BWL, England)
+Aaryavir Sehwag (BAT, India)
+Ashwin Hebbar (BAT, India)
+Balasubramaniam Sachin (BAT, India)
+Kodimela Himateja (BAT, India)
+Shikhar Mohan (BAT, India)
+Md Kounain Quraishi (AR, India)
+Nachiket Bhute (AR, India)
+Samant Jakhar (AR, India)
+Andries Gous (WK, USA)
+Aryan Juyal (WK, India)
+Harvansh Pangalia (WK, India)
+Harvik Desai (WK, India)
+Harsh Raj (BWL, India)
+M Nidheesh (BWL, India)
+Rishabh Rajput (BWL, India)
+Vivek Shelar (BWL, India)
+Karthik B Nair (BWL, India)
+Rahul Bhutra (BWL, India)
+Rohan Bhutra (BWL, India)
+David Wiese (AR, South Africa)
+Matthew Forde (AR, West Indies)
+Mohammad Nabi (AR, Afghanistan)
+Nqobani Mokoena (AR, South Africa)
+Ottneil Baartman (BWL, South Africa)
+Aman Mokhade (BAT, India)
+Jay Jain (BAT, India)
+Paul Walter (BAT, England)
+Rahul Kumar (BAT, India)
+Arjun Rajput (AR, India)
+Deepesh Devendran (AR, India)
+Kartik Yadav (AR, India)
+Mohit Ulva (AR, India)
+Tripuresh Singh (AR, India)
+Aditya Raval (WK, India)
+Ashish Siwach (WK, India)
+Athish SR (WK, India)
+Dinesh Bana (WK, India)
+Rituraj Sharma (WK, India)
+Jakeem Pollard (BWL, West Indies)
+Navpreet Singh (BWL, India)
+Pranav Ragavendra (BWL, India)
+Sahil Bhaskar (BWL, India)
+Tom Balkin (BWL, Australia)
+Aniket Rahal (BWL, India)
+Jassinder Singh (BWL, India)
+Jishan Adil (BWL, India)
+Khairullah Nikmal (BWL, Afghanistan)
+Mayur Patel (BWL, India)
+Ramesh Kumar (BWL, India)
+Tejpreet Singh (BWL, India)
+Chris Green (AR, Australia)
+Eathan Bosch (AR, South Africa)
+Jason Smith (AR, South Africa)
+Lizaad Williams (BWL, South Africa)
+Matthew Fisher (BWL, New Zealand)
+Parth Choudhary (BAT, India)
+Sachin Yadav (BAT, India)
+Yajas Sharma (BAT, India)
+Aman Bhadoriya (AR, India)
+Arjun Azad (AR, India)
+Aryaman Singh (AR, India)
+Maxwell Swaminathan (AR, India)
+Yash Kadam (AR, India)
+Anshuman Hooda (BWL, India)
+Arbind Rai (BWL, India)
+Ishant Bhardwaj (BWL, India)
+JJ Basson (BWL, South Africa)
+Blair Tickner (BWL, New Zealand)
+Jayden Seales (BWL, West Indies)
+Reece Topley (BWL, England)
+Anirudh Singh (BAT, India)
+Anmol Sharma (BAT, India)
+Matthew de Villiers (BAT, South Africa)
+Musaif Ajaz (BAT, India)
+Rahul Raj Namala (BAT, India)
+Dev Lakra (AR, India)
+Jordan Thompson (AR, England)
+Madhav Singh Pathania (AR, India)
+Divansh Rawat (BWL, India)
+Ganesh Suthar (BWL, India)
+Jitender Rana (BWL, India)
+Manit Jasrotia (BWL, India)
+Parush Mandal (BWL, India)
+S Sooraj Varma (BAT, India)
+Shubham Khajuria (BAT, India)
+Sumeir Zaveri (BAT, India)
+Yash Bhatia (BAT, India)
+Chiragvir Dhindsa (AR, India)
+Ajay Yadav (BWL, India)
+Gideon Peters (BWL, South Africa)
+Harsh Tanna (BWL, India)
+Divyansh Joshi (AR, India)
+Kartik Siddhu (AR, India)
+Rajandeep Singh (AR, India)
+Vanshaj Sharma (AR, India)
+Yash Dabas (AR, India)
+Amshi de Silva (AR, USA)
+Aryan Pandey (AR, India)
+Ashwanth Valthapa (AR, India)
+Mopada Ravikiran (AR, India)
+Rohit Kumar (AR, India)
+Yash Rathod (AR, India)
+Ankit Dabas (AR, India)
+Irfan ul-Haq (AR, India)
+Jitender Pal (AR, India)
+Jonty Sidhu (AR, India)
+Pavan Shankar (AR, India)
+Rohan Rana (AR, India)
+Siddhant Bansal (AR, India)
+Sumit Sharma (AR, India)
+
+Removed from the pool (187):
+Aaqib Khan
+Aaron Varghese
+Abdul Bazith
+Abhimanyusingh Rajput
+Abhinav Tejrana
+Abid Mushtaq
+Ackeem Auguste
+Ahammed Imran
+Ajitesh Guruswamy
+Akash Madhwal
+Akhil Scaria
+Akshu Bajwa
+Alzarri Joseph
+Aman Shekhawat
+Anuj Thakral
+Arfaz Mohammad
+Arpit Guleria
+Arpit Rana
+Arsh Kabir Ranga
+Aryaman Singh Dhaliwal
+Atal Rai
+Ayaz Khan
+Ayush Doseja
+Bal Krishna
+Bayanda Majola
+Beau Webster
+Ben Duckett
+Benjamin McDermott
+Bhanu Pania
+Binura Fernando
+Charith Asalanka
+Chintal Gandhi
+Daniel Lategan
+Darshan Nalkande
+David Payne
+Deependra Singh
+Delano Potgieter
+Devon Conway
+Dharmendrasinh Jadeja
+Dhurmil Matkar
+Divesh Sharma
+Dwaine Pretorius
+Esakkimuthu Ayyakutti
+George Garton
+George Linde
+Gulbadin Naib
+Gus Atkinson
+Hardik Raj
+Hemang Patel
+Himanshu Bisht
+Himanshu Sharma
+Ishan Mulchandani
+Ishan Porel
+Izaz Sawariya
+Jacob Bethell
+Jagadeesha Suchith
+Jalaj Saxena
+Jamie Smith
+Jason Behrendorff
+Jhye Richardson
+Joe Clarke
+Jonny Bairstow
+Joshua Little
+Joshua Tongue
+K.Ajay Singh
+K.C. Cariappa
+K.S. Bharat
+Kamindu Mendis
+Kamlesh Nagarkoti
+Karn Sharma
+Keshav Maharaj
+Kulwant Khejroliya
+Kusal Perera
+Kyle Mayers
+Liam Dawson
+Lockie Ferguson
+Luke Wood
+Luvnith Sisodia
+Macneil Noronha
+Madhav Bajaj
+Manan Bhardwaj
+Manish Reddy
+Manoj Bhandage
+Maramreddy Reddy
+Matt Henry
+Matthew Breetzke
+Matthew Short
+Mayank Agarawal
+Mayank Dagar
+Mayank Gusain
+Md Shoriful Islam
+Miles Hammond
+Mitchell Owen
+Mohamed Ali
+Mohammad Waqar Salamkheil
+Mridul Surroch
+Muhammad Abbas
+Muhammed Sharafuddeen
+Murugan Ashwin
+Mustafizur Rahman
+Nahid Rana
+Naman Pushpak
+Nasir Lone
+Navdeep Saini
+Naveen Ul Haq
+Ninad Rathva
+Nishanth Saranu
+Nitin Sai Yadav
+Obed McCoy
+Olly Stone
+Pankaj Jaswal
+Parikshit Dhanak
+Parikshit Valsangkar
+Parth Rekhade
+Parth Vats
+Prerit Dutta
+Prince Rai
+Prithviraj Yarra
+Purav Agarwal
+Pyla Avinash
+Qais Ahmad
+Qamran Iqbal
+R.Sonu Yadav
+Raghav Goyal
+Rahmanullah Gurbaz
+Rahul Buddhi
+Rajan Kumar
+Rajat Verma
+Rajvardhan Hangargekar
+Rakibul Hasan
+Ravi Kumar
+Reeza Hendricks
+Rehan Ahmed
+Ricky Bhui
+Ripal Patel
+Rishabh Chauhan
+Rishad Hossain
+Rohit Yadav
+Roshan Wagshare
+Sabir Khan
+Sachin Dhas
+Sadek Hussain
+Sagar Solanki
+Sandeep Warrier
+Sanjay Yadav
+Saqib Mahmood
+Saumy Pandey
+Saurav Chuahan
+Sean Abbott
+Sediqullah Atal
+Shams Mulani
+Shiva Singh
+Shivalik Sharma
+Shreevatsha Acharya
+Shreyan Chakraborty
+Shreyas Chavan
+Shubham Agrawal
+Shubham Kapse
+Shubham Rana
+Siddhant Rana
+Siddharth Yadav
+Srihari Nair
+Steve Smith
+Suyash Prabhudessai
+Tanay Thyagarajann
+Tanzim Hasan Sakib
+Taskin Ahmed
+Tejas Baroka
+Tejasvi Singh
+Tiaan Van Vuuren
+Tim Robinson
+Tom Moores
+Traveen Mathew
+Tristan Luus
+Utkarsh Singh
+Vansh Bedi
+Vidyadhar Patil
+Vijay Shankar
+Vishal Mandwal
+Vishnu Solanki
+Vishvarajsinh Jadeja
+Vivrant Sharma
+Viyaskanth Vijayakanth
+Wahidullah Zadran
+Waseem Khanday
+Wesley Agar
+Yash Dicholkar
+
+Matched under a different spelling:
+Bevon Jacobs -> Bevon-John Jacobs
+Allah Mohammad Ghazanfar -> AM Ghazanfar
+Mujeeb Ur Rahman -> Mujeeb Rahman
+Yash Dalal -> Yashvardhan Dalal
+Mohammed Izhar -> Mohammad Izhar
+Satyanarayana Raju -> PV.Satyanarayana Raju
+Kumar Kartikeya -> Kumar Kartikeya Singh
+Dan Lawrence -> Daniel Lawrence
+Will Sutherland -> William Sutherland
+Emanjot Singh Chahal -> Emanjot Chahal
+Yudhvir Singh -> Yudhvir Singh Charak
+Kunal Singh Rathore -> Kunal Rathore
+Will O'Rourke -> William Orourke
+Varun Bisht -> Varun Raj Singh Bisht
+Pugazhendi Akash -> Akash Pugazhanthi
+Rakshan Readdi -> C.Rakshann Readdi
+Eden Apple Tom -> Edhen Tom
+Dheeraj Kumar -> M.Dheeraj Kumar
+Hrithik Shokeen -> Hritik Shokeen
+Praveen Dubey -> Pravin Dubey
+Luckyraj Vaghela -> Luckyrajsinh Vaghela
